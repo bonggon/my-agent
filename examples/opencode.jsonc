@@ -8,6 +8,15 @@
     "provider": "tavily"
   },
 
+  // Neo4j Aura 호스팅 MCP (미적분 지식그래프). 비밀번호 없음: `opencode mcp auth neo4j` 로 Aura 로그인
+  "mcp": {
+    "neo4j": {
+      "type": "remote",
+      "url": "https://7440000f.mcp-instances.neo4j.io",
+      "enabled": true
+    }
+  },
+
   // 권한 규칙: effect = allow | ask | deny
   "permissions": [
     { "action": "websearch", "resource": "*", "effect": "allow" }
