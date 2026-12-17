@@ -1,0 +1,15 @@
+// OpenCode V2 설정 예시 (Windows 전역 위치: %USERPROFILE%\.config\opencode\opencode.jsonc)
+// API 키와 프록시 주소는 이 파일이 아니라 환경 변수(setx / opencode service set env)로 넣습니다.
+{
+  "$schema": "https://opencode.ai/config.json",
+
+  // 웹 검색 제공자: TAVILY_API_KEY 환경 변수 필요
+  "websearch": {
+    "provider": "tavily"
+  },
+
+  // 권한 규칙: effect = allow | ask | deny
+  "permissions": [
+    { "action": "websearch", "resource": "*", "effect": "allow" }
+  ]
+}
